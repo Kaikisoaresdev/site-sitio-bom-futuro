@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #333333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.destaque-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.destaque-produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.destaque-produto .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.destaque-produto h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.destaque-produto p {
+    font-size: 1.2em;
+    color: #555555;
+}
+
+.recursos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.recursos .lista-recursos {
+    flex: 1;
+    min-width: 250px;
+}
+
+.recursos .lista-recursos ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.recursos .lista-recursos li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #555555;
+}
+
+.recursos .lista-recursos li img {
+    margin-right: 10px;
+    width: 80px;
+    height: 80px;
+}
+
+.recursos .imagens-recursos {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.recursos .imagens-recursos img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .destaque-produto {
+        grid-template-columns: 1fr;
+    }
+
+    .recursos {
+        flex-direction: column;
+    }
+
+    .recursos .lista-recursos,
+    .recursos .imagens-recursos {
+        width: 100%;
+    }
+}
