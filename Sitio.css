@@ -128,3 +128,10 @@ nav a:hover {
         width: 100%;
     }
 }
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
